@@ -117,7 +117,6 @@ Other ways
 ------
 
 - Huntcaster https://huntcaster.com/ 💸 + 😀 (Maximize Your Launch: Get The Attention You Deserve)
-- Shipstreams https://shipstreams.com/ 💸 + 😐 (Stream your launch / idea)
 
 Podcasts & Radio Shows
 ------
@@ -272,6 +271,7 @@ these links look like they're dead.
 - Beterest beterest.com/ (SSL certificate error)
 - Startup88 startup88.com (Little bit strange)
 - Aidem Network aidem.network 💰 + 😀
+- Shipstreams shipstreams.com 💸 + 😐 (doesn't exist anymore, domain has now casino/spam on it)
 
 On my own behalf
 ------
