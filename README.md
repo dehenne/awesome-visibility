@@ -46,7 +46,6 @@ Communities
 - Glitch https://glitch.com/ 💸 + 😀
 - Hacker News https://news.ycombinator.com/ 💸 + 😐
 - Indie Hackers https://www.indiehackers.com/ 💸 + 😀
-- Makerlog https://getmakerlog.com  💸 + 😀
 - MakerPad https://www.makerpad.co/ 💸 + 😀 (in combination with Makerlog)
 - MicroLaunch https://microlaunch.net/ 💸 + 😀
 - Product Hunt https://www.producthunt.com/ 💸 + 😀
@@ -117,7 +116,6 @@ Other ways
 ------
 
 - Huntcaster https://huntcaster.com/ 💸 + 😀 (Maximize Your Launch: Get The Attention You Deserve)
-- Shipstreams https://shipstreams.com/ 💸 + 😐 (Stream your launch / idea)
 
 Podcasts & Radio Shows
 ------
@@ -272,6 +270,8 @@ these links look like they're dead.
 - Beterest beterest.com/ (SSL certificate error)
 - Startup88 startup88.com (Little bit strange)
 - Aidem Network aidem.network 💰 + 😀
+- Shipstreams https://shipstreams.com/ 💸 + 😐 (project no longer exists)
+- Makerlog https://getmakerlog.com  💸 + 😀 (project no longer exists)
 
 On my own behalf
 ------
