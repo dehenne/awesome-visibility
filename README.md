@@ -131,6 +131,7 @@ Directories 🌟🌟🌟
 
 - Alternate Tools https://www.alternate.tools/ 💸
 - AlternativeTo https://alternativeto.net/ 💸
+- qmetrics.net https://qmetrics.net/submit 💸 + 😀 (only open-source projects)
 - 10words https://10words.io/ 💸
 - Betalist https://betalist.com/ 💸
 - Confetti SaaS https://confettisaas.com/ 💸
