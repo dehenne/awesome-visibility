@@ -148,6 +148,7 @@ Directories 🌟🌟
 
 - 10015 Product Finder https://10015.io/product-finder 💸 + 💰
 - AppRater https://apprater.net/ 💸
+- Awesome AI Startups https://github.com/nowork-studio/awesome-ai-startups 💸
 - Awesome Indie https://awesomeindie.com/ 💸
 - Betabound https://www.betabound.com/ 💸
 - BetaPage https://betapage.co/ 💸 + 💰
