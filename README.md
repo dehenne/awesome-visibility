@@ -266,6 +266,7 @@ these links look like they're dead.
 - Growingpage growingpage.com/ 💸
 - FeedMyApp feedmyapp.com/ 💰
 - SaaSHub saashub.com/ 💸 + 💰
+- Tool Index toolindex.net/ 💸 + 💰
 - Saasified saasified.co/ 💸
 - Starticorn starticorn.com/submit/ 💰
 - StartUpLift startuplift.com/ 💰
