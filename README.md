@@ -180,6 +180,7 @@ Directories 🌟🌟
 - Startup Roulette https://startuproulette.com/promote-my-startup 💸 + 💰
 - StartupStash https://startupstash.com/ 💸
 - Startup Tracker https://startuptracker.io/ 💸
+- Stepthrough https://ynteractive.com/content/ai-tools/submit 💸 + 😀 (Free AI tools directory, dofollow listing, submit API for agents)
 - TechFaster https://techfaster.com/ 💸
 - Toolfound https://toolfound.com/ 💸 + 😀
 - The Startup Pitch https://thestartuppitch.com/ 💸
