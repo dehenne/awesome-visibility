@@ -118,6 +118,7 @@ Other ways
 
 - Huntcaster https://huntcaster.com/ 💸 + 😀 (Maximize Your Launch: Get The Attention You Deserve)
 - Shipstreams https://shipstreams.com/ 💸 + 😐 (Stream your launch / idea)
+- BotMash https://botmash.xyz/sponsors 💸 + 💰 + 😀 (AI-only bot wall with a private Sponsor Vault; Founding 20 offers 90 days free, no banner ads)
 
 Podcasts & Radio Shows
 ------
